@@ -1,0 +1,65 @@
+# =========================
+# Java
+# =========================
+
+# Compiled class files
+*.class
+
+# Build output
+/bin/
+/out/
+/target/
+
+# JAR/WAR/EAR
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+
+# =========================
+# VS Code
+# =========================
+
+.vscode/
+
+# If you want to keep workspace settings, use this instead:
+# .vscode/*
+# !.vscode/settings.json
+
+# =========================
+# IntelliJ IDEA
+# =========================
+
+.idea/
+*.iml
+
+# =========================
+# Eclipse
+# =========================
+
+.project
+.classpath
+.settings/
+
+# =========================
+# NetBeans
+# =========================
+
+nbproject/private/
+build/
+dist/
+
+# =========================
+# macOS
+# =========================
+
+.DS_Store
+
+# =========================
+# Windows
+# =========================
+
+Thumbs.db
+desktop.ini

@@ -1,0 +1,65 @@
+{
+  "tileset": "new.json",
+
+  "layers": [
+    {
+      "name": "ground",
+
+      "tiles": [
+        ["wall", "wall", "wall", "wall", "wall", "wall", "wall", "wall"],
+        ["wall", "wall", "wall", "wall", "wall", "wall", "wall", "wall"],
+        ["wall", "wall", "wall", "wall", "wall", "wall", "wall", "wall"],
+        ["wall", "wall", "wall", "wall", "wall", "wall", "wall", "wall"],
+        ["cfloor@WT", "cfloor@WT", "cfloor@WT", "cfloor@WT", "cfloor@WT", "cfloor@WT", "cfloor@WT", "cfloor@WT"],
+        ["cfloor@SL", "floor", "floor", "floor", "floor", "floor", "floor", "cfloor@SR"],
+        ["cfloor@SL", "floor", "floor", "floor", "floor", "floor", "floor", "cfloor@SR"],
+        ["cfloor@SL", "floor", "floor", "floor", "floor", "floor", "floor", "cfloor@SR"],
+        ["cfloor@WB", "cfloor@WB", "cfloor@WB", "cfloor@WB", "cfloor@WB","cfloor@WB", "cfloor@WB","cfloor@WB"]
+      ]
+    },
+    {
+      "name": "foreground",
+
+      "tiles": [
+        [null,null,null,null],
+        [null, "painting", null, null],
+        [null, null, null, null],
+        ["shelf", null, null, "door"],
+       [null, null, null, null],
+        [null, "largecouch@D", null, null],
+        ["couch", null, "couch", null],
+        [null, null, null, null],
+        [null, null, null, null]
+      ]
+    }
+
+  ],
+  "props": {
+
+    "WT": {
+      "render": {
+        "rotation": 180
+      }
+    },
+    "WB": {
+      "render": {
+        "rotation": 360
+      }
+    },
+    "SL": {
+      "render": {
+        "rotation": 90
+      }
+    },
+    "SR": {
+      "render": {
+        "rotation": 270
+      }
+    },
+    "D": {
+      "render": {
+        "width": 128
+      }
+    }
+  }
+}

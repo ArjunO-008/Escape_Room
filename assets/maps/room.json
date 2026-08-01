@@ -1,0 +1,50 @@
+{
+  "tileset": "tileset.json",
+
+  "layers": [
+
+    {
+      "name": "ground",
+
+      "tiles": [
+        ["rail", "rail", "rail", "rail"],
+        ["rail", "rail", "rail", "rail"],
+        ["rail", "rail", "rail", "rail"],
+        ["rail", "rail", "rail", "rail"]
+      ]
+    }
+  ],
+  "props": {
+
+    "A": {
+      "render": {
+        "rotation": 30
+      }
+    },
+
+    "B": {
+      "render": {
+        "opacity": 0.5
+      }
+    },
+
+    "C": {
+      "render": {
+        "flipX": true
+      }
+    },
+
+    "D": {
+      "render": {
+        "flipY": true
+      }
+    },
+
+    "E": {
+      "render": {
+        "offsetY": -12
+      }
+    }
+
+  }
+}
